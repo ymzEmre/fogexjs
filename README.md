@@ -92,8 +92,8 @@ isCreditCard.isCreditCard('4140 5542 4728 1917', 'VISA'); // true
 
 |                                                           |                                                       |
 | --------------------------------------------------------- | ----------------------------------------------------- |
-| ![](https://avatars.githubusercontent.com/u/19785698?v=4) | Emre Yilmaz \| [@ymzEmre](https://github.com/ymzEmre) |
-| ![](https://avatars.githubusercontent.com/u/39124676?v=4) | Ahmet Ozkan \| [@ahmet](https://github.com/ahmet021)  |
+| Emre Yilmaz \| [@ymzEmre](https://github.com/ymzEmre) |
+| Ahmet Ozkan \| [@ahmet](https://github.com/ahmet021)  |
 
 ## Contribution
 
@@ -107,7 +107,7 @@ To report a bug: Please report it using GitHub Issues.
 
 ## MIT License
 
-Copyright (c) 2022 Emre Yilmaz & Ahmet Ozkan
+Copyright (c) 2027 Emre Yilmaz & Ahmet Ozkan
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
